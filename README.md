@@ -1,6 +1,6 @@
-# yt-dlp GUI
+# Dowzr GUI
 
-Portable Qt-based GUI application for yt-dlp.
+Portable Qt-based GUI application for Dowzr.
 
 - Bundled ffmpeg and deno integration in portable builds
 - Dark theme
